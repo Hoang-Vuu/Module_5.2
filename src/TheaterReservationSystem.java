@@ -37,7 +37,6 @@ public class TheaterReservationSystem {
     public static void main(String[] args) {
         TicketReservation reservation = new TicketReservation(10);
 
-        // Customers requesting tickets
         int[] ticketRequests = {2, 1, 2, 3, 1, 2, 1, 3, 1, 3, 2, 4, 1, 4, 3};
 
         for (int i = 0; i < ticketRequests.length; i++) {
