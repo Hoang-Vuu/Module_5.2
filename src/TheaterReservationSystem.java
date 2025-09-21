@@ -5,7 +5,6 @@ class TicketReservation {
         this.availableSeats = seats;
     }
 
-    // Synchronized method to ensure thread safety
     public synchronized boolean reserveTickets(String customerName, int tickets) {
         if (tickets <= availableSeats) {
             availableSeats -= tickets;
