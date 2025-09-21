@@ -35,7 +35,6 @@ class Customer extends Thread {
 
 public class TheaterReservationSystem {
     public static void main(String[] args) {
-        // Theater with 10 seats available
         TicketReservation reservation = new TicketReservation(10);
 
         // Customers requesting tickets
